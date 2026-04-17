@@ -1,0 +1,299 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2? family= Passion+One:wght@400;700;900 & display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family= Sriracha & display=swap');
+
+:root {
+    --fonte1: verdana, Geneva, tahoma, sans-serif;
+    --fonte2: 'arial black', Gadget, sans-serif;
+    --fonte3: 'Sriracha', cursive;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+html, body {
+    min-height: 100vh;
+    font-family: var(--fonte1);
+
+}
+
+header {
+    background-color: rgb(12, 73, 40);
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.painel {
+    padding-top: 50px;
+    min-height: 40vh;
+    max-height: fit-content;
+    
+    background: url('../imagens/cfrptn.jpg') bottom center/cover;
+    border-radius: 0px 0px 30px 30px;
+    background-size: cover;
+    background-position: bottom center;
+
+    transition: background-position 0.8s;
+    transform-style: preserve-3d;
+  }
+
+  .painel:hover {
+    text-align: bottom;
+    background-position: center center;
+  }
+
+  .tex {
+    transition: text-decoration 0.8s;
+    transform-style: preserve-3d;
+  }
+
+  .tex:hover {
+    text-align: 100ppx;
+  }
+
+header > h1 {
+    /*padding-top: 100px;*/
+    font-variant: small-caps;
+    font-family: var(--fonte2);
+    font-size: 6vw;
+}
+
+section.titlo1 {
+    padding: 10px;
+}
+
+section > h2 {
+    width: 99%;
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    margin: 80px 0px 0px 0px;
+    font-size: 5vw;
+    text-align: center;
+    padding: 20px 0px 20px 0px;
+    border-radius: 0px 0px 30px 30px;
+
+    box-shadow: 4px 8px 32px 4px rgba(31, 38, 135, 0.445);
+    backdrop-filter: blur( 13.5px );
+    -webkit-backdrop-filter: blur( 13.5px );
+    transition: all 0.3s ease;
+}
+
+section > h2:hover {
+    transform: scale(1.01);
+    /*translate: 0px 10px;*/
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    box-shadow: 4px 8px 32px 4px rgba(31, 38, 135, 0.645);
+}
+
+section > h3 {
+    width: 99%;
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    margin: 80px 0px 0px 0px;
+    font-size: 4vw;
+    text-align: center;
+    padding: 20px 0px 20px 0px;
+    border-radius: 0px 0px 30px 30px;
+}
+
+section > h3:hover {
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    box-shadow: 4px 8px 32px 4px rgba(31, 38, 135, 0.645);
+}
+
+header > p {
+    padding-bottom: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+section {
+    padding-top: 0vh;
+    padding-bottom: 10vh;
+    line-height: 2em;
+    padding-left: 16px;
+    padding-right: 13px;
+    font-family: var(--fonte3);
+    font-size: 3.5vw;
+}
+
+section > ul {
+    padding: 1em;
+}
+
+section > p {
+    padding: 1em;
+
+}
+
+section > h1 {
+    font-size: 4vw;
+    text-align: left;
+    padding-bottom: 50px;
+}
+
+section.normal {
+    background-color: white;
+    color: black;
+}
+
+section.p1 {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 2vw;
+}
+
+
+section.imagem {
+    background-color: rgb(43, 42, 42);
+    color: white;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.479);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+section.imagem > p {
+    display:inline-flex;
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.527);
+    text-shadow: 1px 1px 0px black;
+}
+
+section#img01 {
+    background-image: url('../imagens/cacau01.jpg');
+    background-position: left center;
+    border-style: double;
+    border-width: 20px;
+    background-size: 150% cover;
+}
+
+section#img02 {
+    background-image: url('../imagens/banana02.jpg');
+    border-style: double;
+    border-width: 20px;                                              
+}
+
+section#img03 {
+    background-image: url('../imagens/mandioca03.jpg');
+    border-style: double;
+    border-width: 20px;                                                                          
+}
+
+section#img04 {
+    background-image: url('../imagens/solo04.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img05 {
+    background-image: url('../imagens/solo05.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img06 {
+    background-image: url('../imagens/importancia06.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img07 {
+    background-image: url('../imagens/praga07.webp');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img08 {
+    background-image: url('../imagens/pragaC08.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img09 {
+    background-image: url('../imagens/pragaB09.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img10 {
+    background-image: url('../imagens/pragaM10.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img11 {
+    background-image: url('../imagens/evitar11.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+section#img12 {
+    background-image: url('../imagens/controle12.jpg');
+    border-style: double;
+    border-width: 20px;
+}
+
+footer {
+    background-color: rgb(12, 73, 40);
+    color: white;
+    text-align: center;
+    padding: 0px;
+    margin-block-end: -900px;
+}
+.efeito-vidro {
+    box-shadow: 4px 8px 32px 4px rgba(31, 38, 135, 0.445);
+    backdrop-filter: blur( 13.5px );
+    -webkit-backdrop-filter: blur( 13.5px );
+    border-radius: 10px;
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    background: rgba(255, 255, 255, 0.2);
+    margin: 2em;
+
+  padding: 1.75rem 4.5rem;
+  border-radius: 15px;
+  /*font-size: 1rem;*/
+  cursor: pointer;
+    transition: all 0.3s ease;
+  }
+.efeito-vidro:hover {
+    transform: scale(1.08);
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.subT {
+    width: 95%;
+    font-size: 4vw;
+    font-weight: bold;
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    padding: 15px 10px 15px 10px;
+    border-radius: 0px 10px 10px 0px;
+
+    box-shadow: 4px 8px 32px 4px rgba(31, 135, 112, 0.315);
+    backdrop-filter: blur( 13.5px );
+    -webkit-backdrop-filter: blur( 13.5px );
+    text-align: left;
+     transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+     display: block;
+}
+
+.subT:hover {
+
+    transform: scale(1.022);
+    background: linear-gradient(to left, rgba(97, 204, 147, 0.705),  rgba(22, 110, 63, 0.651),rgb(21, 110, 81));
+    box-shadow: 4px 8px 32px 4px rgba(31, 38, 135, 0.645);
+}
